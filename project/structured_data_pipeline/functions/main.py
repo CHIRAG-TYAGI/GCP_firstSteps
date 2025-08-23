@@ -111,11 +111,14 @@ class BigQueryLoader:
         self.project_id = project_id
         self.dataset_id = dataset_id
 
-    def load_to_staging(self, df, table_name):
+    def load_to_staging(self, df, table_name, source_file=None):
         """Load data to BigQuery staging table"""
         try:
-            # Add processing timestamp
-            df['processed_timestamp'] = datetime.utcnow()
+            # Add metadata columns
+            current_time = datetime.utcnow()
+            df['processed_timestamp'] = current_time
+            df['source_file'] = source_file
+            df['batch_id'] = f"{source_file}_{current_time.strftime('%Y%m%d_%H%M%S')}"
             
             # Create staging table name
             staging_table = f"{self.project_id}.{self.dataset_id}.staging_{table_name}"
@@ -172,7 +175,7 @@ class BigQueryLoader:
             raise
 
     def move_to_production(self, staging_table, prod_table):
-        """Move data from staging to production"""
+        """Move data from staging to production using MERGE for deduplication"""
         try:
             # Create production table if it doesn't exist
             create_table_query = f"""
@@ -183,16 +186,61 @@ class BigQueryLoader:
             create_job = bigquery_client.query(create_table_query)
             create_job.result()
             
-            # Move data from staging to production
-            insert_query = f"""
-            INSERT INTO `{self.project_id}.{self.dataset_id}.{prod_table}`
-            SELECT * FROM `{staging_table}`
+            # Move data from staging to production using MERGE
+            merge_query = f"""
+            MERGE INTO `{self.project_id}.{self.dataset_id}.{prod_table}` T
+            USING (
+                SELECT *,
+                ROW_NUMBER() OVER (
+                    PARTITION BY customer_id 
+                    ORDER BY processed_timestamp DESC
+                ) as rn
+                FROM `{staging_table}`
+            ) S
+            ON T.customer_id = S.customer_id
+            WHEN MATCHED AND S.rn = 1 THEN
+                UPDATE SET
+                    first_name = S.first_name,
+                    last_name = S.last_name,
+                    email = S.email,
+                    registration_date = S.registration_date,
+                    country = S.country,
+                    processed_timestamp = S.processed_timestamp,
+                    source_file = S.source_file,
+                    batch_id = S.batch_id
+            WHEN NOT MATCHED BY TARGET AND S.rn = 1 THEN
+                INSERT (
+                    customer_id, first_name, last_name, email, 
+                    registration_date, country, processed_timestamp,
+                    source_file, batch_id
+                )
+                VALUES (
+                    customer_id, first_name, last_name, email,
+                    registration_date, country, processed_timestamp,
+                    source_file, batch_id
+                )
             """
             
-            job = bigquery_client.query(insert_query)
+            job = bigquery_client.query(merge_query)
             job.result()
             
-            logger.info(f"Moved data from {staging_table} to {prod_table}")
+            # Log the number of affected rows
+            count_query = f"""
+            SELECT COUNT(*) as cnt FROM `{staging_table}`
+            """
+            count_job = bigquery_client.query(count_query)
+            count_result = count_job.result()
+            row_count = next(count_result).cnt
+            
+            logger.info(f"Processed {row_count} rows from {staging_table} to {prod_table}")
+            
+            # Clear staging table
+            clear_query = f"""
+            TRUNCATE TABLE `{staging_table}`
+            """
+            clear_job = bigquery_client.query(clear_query)
+            clear_job.result()
+            logger.info(f"Cleared staging table {staging_table}")
             
         except Exception as e:
             logger.error(f"Production table load error: {str(e)}")
