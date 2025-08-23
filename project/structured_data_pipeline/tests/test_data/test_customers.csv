@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,registration_date,country
+C1,John,Doe,john@test.com,2025-01-01,USA
+C2,Jane,Smith,jane@test.com,2025-01-02,UK
+C3,Bob,Johnson,john@test.com,2025-01-03,CAN
+C4,,Brown,johntest.com,2025-01-04,AUS
+C5,Charlie,Wilson,charlie@test.com,2025-01-05,

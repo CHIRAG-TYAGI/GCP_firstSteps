@@ -1,0 +1,37 @@
+{
+    "customers": {
+        "customer_id": "STRING",
+        "first_name": "STRING",
+        "last_name": "STRING",
+        "email": "STRING",
+        "registration_date": "TIMESTAMP",
+        "country": "STRING",
+        "processed_timestamp": "TIMESTAMP"
+    },
+    "orders": {
+        "order_id": "STRING",
+        "customer_id": "STRING",
+        "order_date": "TIMESTAMP",
+        "status": "STRING",
+        "payment_method": "STRING",
+        "total_amount": "FLOAT",
+        "processed_timestamp": "TIMESTAMP"
+    },
+    "products": {
+        "product_id": "STRING",
+        "name": "STRING",
+        "category": "STRING",
+        "price": "FLOAT",
+        "description": "STRING",
+        "stock_quantity": "INTEGER",
+        "processed_timestamp": "TIMESTAMP"
+    },
+    "order_items": {
+        "order_item_id": "STRING",
+        "order_id": "STRING",
+        "product_id": "STRING",
+        "quantity": "INTEGER",
+        "unit_price": "FLOAT",
+        "processed_timestamp": "TIMESTAMP"
+    }
+}

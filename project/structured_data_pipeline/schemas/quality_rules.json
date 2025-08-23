@@ -1,0 +1,50 @@
+{
+    "customers": [
+        {
+            "column": "customer_id",
+            "rule": "not_null",
+            "check": "lambda x: pd.notna(x)"
+        },
+        {
+            "column": "email",
+            "rule": "email_format",
+            "check": "lambda x: pd.notna(x) and '@' in str(x)"
+        }
+    ],
+    "orders": [
+        {
+            "column": "order_id",
+            "rule": "not_null",
+            "check": "lambda x: pd.notna(x)"
+        },
+        {
+            "column": "total_amount",
+            "rule": "positive_amount",
+            "check": "lambda x: x >= 0"
+        }
+    ],
+    "products": [
+        {
+            "column": "product_id",
+            "rule": "not_null",
+            "check": "lambda x: pd.notna(x)"
+        },
+        {
+            "column": "price",
+            "rule": "positive_price",
+            "check": "lambda x: x > 0"
+        }
+    ],
+    "order_items": [
+        {
+            "column": "order_item_id",
+            "rule": "not_null",
+            "check": "lambda x: pd.notna(x)"
+        },
+        {
+            "column": "quantity",
+            "rule": "positive_quantity",
+            "check": "lambda x: x > 0"
+        }
+    ]
+}
