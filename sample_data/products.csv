@@ -1,0 +1,51 @@
+product_id,name,category,price,description,stock_quantity
+d9342f74-630d-4975-aa64-69f1c7618824,Product0,Books,145.67,Description for Product0,18
+117b87f4-d8ca-4c54-9c7d-dfebd8acaada,Product1,Books,948.69,Description for Product1,93
+ba535c41-d80c-4120-a28f-11f19d55d1d4,Product2,Electronics,678.27,Description for Product2,37
+f4e429e3-28bd-4ce6-aff2-aac33d93c804,Product3,Electronics,571.98,Description for Product3,97
+7666e03c-9400-43b0-91db-8a96aa6f6c89,Product4,Clothing,258.52,Description for Product4,31
+33b9c65d-3cfc-4e49-96e9-4dc7ec506d70,Product5,Home & Garden,398.15,Description for Product5,31
+98d5631b-7987-41d2-bb37-0ff2edec3a1e,Product6,Sports,734.59,Description for Product6,97
+e5cb75a0-4477-4eba-b684-9ab69fab58f4,Product7,Books,281.05,Description for Product7,62
+c02a04d0-da19-452e-9fc1-017cac047d92,Product8,Sports,561.66,Description for Product8,56
+334425c2-de3a-4750-a076-3e6388c7eeb0,Product9,Electronics,605.54,Description for Product9,85
+4e44a95e-d16e-4e57-af7c-4b628901ff05,Product10,Books,975.3,Description for Product10,96
+1966d2fe-be22-4f2b-8b9e-4e3b95a21787,Product11,Clothing,489.31,Description for Product11,49
+302a45fb-c16b-4db3-81db-27a904b07f11,Product12,Electronics,894.61,Description for Product12,73
+2a57f57b-ec81-48ab-98b7-20b3270f3d74,Product13,Clothing,189.47,Description for Product13,84
+2614f35b-5ae3-4330-b67e-0541f04db780,Product14,Electronics,663.63,Description for Product14,57
+2007e4c9-5580-4b71-809f-d7014a0b7b5e,Product15,Electronics,986.59,Description for Product15,95
+e702ecb5-e4e7-4fef-b4d6-93ba1db89e35,Product16,Home & Garden,181.07,Description for Product16,31
+acb95fb5-303a-478e-bc2d-df5409fd7f7a,Product17,Books,289.69,Description for Product17,1
+98bf0c1b-141f-4fbb-9712-39e45fe09d2e,Product18,Electronics,983.75,Description for Product18,67
+96072cf5-22dc-473a-9da0-cf3b33d7d9f8,Product19,Sports,246.15,Description for Product19,44
+79737ea5-38fa-4098-b951-fd16b80131dc,Product20,Home & Garden,429.81,Description for Product20,60
+25be3c03-86f3-46fe-ae93-4b0ced1d89cb,Product21,Sports,55.52,Description for Product21,63
+1ef8b916-406c-48d3-9f59-41b397ed0904,Product22,Books,780.01,Description for Product22,68
+d5e54d55-ed20-40f7-bd13-a52571826ea0,Product23,Home & Garden,340.73,Description for Product23,22
+1744bcdb-130e-4ef8-9fa7-807d21fb0e74,Product24,Electronics,886.46,Description for Product24,15
+275156ce-4337-4d1a-a5ca-f9467c731105,Product25,Books,904.53,Description for Product25,16
+d0dd0504-845d-4ef3-b039-096eaf09407a,Product26,Home & Garden,994.71,Description for Product26,75
+b99ce98e-4f81-4fb2-a4a1-b2519eabb790,Product27,Books,241.29,Description for Product27,87
+780a5008-01e8-4268-b8e6-89c64c64a677,Product28,Sports,971.59,Description for Product28,25
+7bd2dee4-db1b-45e0-ad74-3e30f19cc592,Product29,Books,347.88,Description for Product29,30
+8e606c5a-31d6-4d35-bed9-d102368d57c1,Product30,Clothing,373.93,Description for Product30,76
+3c0f7046-822d-49af-ac93-4dcde01c635b,Product31,Sports,359.74,Description for Product31,68
+3fdf592e-f8f5-4849-9628-624e1965be06,Product32,Sports,380.44,Description for Product32,29
+7a430a11-c7af-4dcb-8a43-714bdc3d6c7c,Product33,Home & Garden,740.86,Description for Product33,58
+1902e308-2827-4a4d-ab36-4a6cb543fc2d,Product34,Sports,118.99,Description for Product34,58
+62d180f8-d876-4785-9b34-9d10ac00628d,Product35,Home & Garden,430.85,Description for Product35,46
+b2c8d2f5-00d0-4df7-bd13-d097ddb82d00,Product36,Clothing,692.8,Description for Product36,39
+acf5ec9c-d2ad-4c25-baa9-c75884c94b09,Product37,Clothing,159.09,Description for Product37,85
+5bc3870a-dbcc-42a5-8510-d2321644439f,Product38,Electronics,553.29,Description for Product38,4
+6e0ae86e-ffef-4967-b0e3-c45a87389b71,Product39,Electronics,194.1,Description for Product39,0
+30f52bf9-7c12-4e3e-8b98-b3a11f38b879,Product40,Sports,843.47,Description for Product40,64
+aa8426c3-28c9-4796-a08c-32a7211f92f1,Product41,Home & Garden,537.91,Description for Product41,92
+e986bf69-ddae-4866-ac3d-908c98e489f9,Product42,Electronics,88.13,Description for Product42,6
+310725ad-d3f9-43cd-a205-e9564f822fc2,Product43,Sports,838.42,Description for Product43,84
+961dfb36-22db-47b1-8ea9-47c4dd2a4afd,Product44,Home & Garden,388.39,Description for Product44,99
+65c5520b-22ff-4a3f-8a7b-003d2b4ffc93,Product45,Books,65.53,Description for Product45,6
+74956861-900f-4b94-beeb-e72a1a3fb7d7,Product46,Home & Garden,890.87,Description for Product46,63
+6f127f07-4907-4c2d-837b-c7bfcc032a67,Product47,Clothing,532.93,Description for Product47,42
+912bc390-7060-4ff7-bdb7-3a008dcb0e50,Product48,Home & Garden,429.61,Description for Product48,34
+8cb50da8-d5ba-4bfc-b10a-22efb038a77b,Product49,Sports,57.93,Description for Product49,27

@@ -1,0 +1,802 @@
+[
+  {
+    "customer_id": "67b45173-ecb9-472b-87fe-d8d685a3ca8e",
+    "first_name": "User0",
+    "last_name": "LastName0",
+    "email": "user0@example.com",
+    "registration_date": "2024-11-08T15:24:26.809512",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "a50ee325-2923-43da-8c4b-97862223d476",
+    "first_name": "User1",
+    "last_name": "LastName1",
+    "email": "user1@example.com",
+    "registration_date": "2025-03-21T15:24:26.809683",
+    "country": "USA"
+  },
+  {
+    "customer_id": "f9179ac3-94f0-4cc7-95ce-f1a0b80657fc",
+    "first_name": "User2",
+    "last_name": "LastName2",
+    "email": "user2@example.com",
+    "registration_date": "2025-01-23T15:24:26.809744",
+    "country": "USA"
+  },
+  {
+    "customer_id": "784922d7-a1b6-401d-b2f1-14fc434a565f",
+    "first_name": "User3",
+    "last_name": "LastName3",
+    "email": "user3@example.com",
+    "registration_date": "2024-11-24T15:24:26.809791",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "6430b0f8-09b2-4cfa-a735-56d554a8a7c7",
+    "first_name": "User4",
+    "last_name": "LastName4",
+    "email": "user4@example.com",
+    "registration_date": "2025-06-17T15:24:26.809838",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "90c1efa8-6bff-4e8f-a9ae-93c99c7bb276",
+    "first_name": "User5",
+    "last_name": "LastName5",
+    "email": "user5@example.com",
+    "registration_date": "2025-01-19T15:24:26.809877",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "a3c103ca-866f-4e4c-95f4-7434494f4625",
+    "first_name": "User6",
+    "last_name": "LastName6",
+    "email": "user6@example.com",
+    "registration_date": "2025-05-18T15:24:26.809913",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "6d34be06-0934-47fb-92ab-c757c5d67ca6",
+    "first_name": "User7",
+    "last_name": "LastName7",
+    "email": "user7@example.com",
+    "registration_date": "2025-05-28T15:24:26.809972",
+    "country": "USA"
+  },
+  {
+    "customer_id": "08ff74df-84b0-4d05-8027-1bba129c32d4",
+    "first_name": "User8",
+    "last_name": "LastName8",
+    "email": "user8@example.com",
+    "registration_date": "2025-04-19T15:24:26.810028",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "856e197f-115d-4ec8-ad78-1859fb65ce47",
+    "first_name": "User9",
+    "last_name": "LastName9",
+    "email": "user9@example.com",
+    "registration_date": "2025-01-04T15:24:26.810083",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "e0b2168f-1ff9-4f1b-944d-e335fbc85845",
+    "first_name": "User10",
+    "last_name": "LastName10",
+    "email": "user10@example.com",
+    "registration_date": "2024-11-15T15:24:26.810114",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "50bfab72-4db2-4db7-a3a3-1268dec929d0",
+    "first_name": "User11",
+    "last_name": "LastName11",
+    "email": "user11@example.com",
+    "registration_date": "2025-02-20T15:24:26.810148",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "c40d5355-981c-4394-b17c-1d8fee4f89ef",
+    "first_name": "User12",
+    "last_name": "LastName12",
+    "email": "user12@example.com",
+    "registration_date": "2025-02-27T15:24:26.810167",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "55ecc527-e4fb-406d-baab-3de9fa3d9d2e",
+    "first_name": "User13",
+    "last_name": "LastName13",
+    "email": "user13@example.com",
+    "registration_date": "2025-08-06T15:24:26.810182",
+    "country": "USA"
+  },
+  {
+    "customer_id": "a4bb2804-0f2b-4c53-b4cc-f15b545a1f75",
+    "first_name": "User14",
+    "last_name": "LastName14",
+    "email": "user14@example.com",
+    "registration_date": "2025-07-23T15:24:26.810198",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "c4cb1cb5-88ac-4fb1-a801-a2fda49e8504",
+    "first_name": "User15",
+    "last_name": "LastName15",
+    "email": "user15@example.com",
+    "registration_date": "2025-01-20T15:24:26.810212",
+    "country": "USA"
+  },
+  {
+    "customer_id": "778e0bba-f01f-49a5-8113-570638a8c7a2",
+    "first_name": "User16",
+    "last_name": "LastName16",
+    "email": "user16@example.com",
+    "registration_date": "2025-04-16T15:24:26.810228",
+    "country": "USA"
+  },
+  {
+    "customer_id": "b867fbda-9493-4b6f-ac4b-672544d82a04",
+    "first_name": "User17",
+    "last_name": "LastName17",
+    "email": "user17@example.com",
+    "registration_date": "2025-07-19T15:24:26.810244",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "353117bc-09b7-4cfe-a73a-0eb6804f8559",
+    "first_name": "User18",
+    "last_name": "LastName18",
+    "email": "user18@example.com",
+    "registration_date": "2025-07-01T15:24:26.810263",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "3087f93e-b7da-4247-ae05-137b0b284693",
+    "first_name": "User19",
+    "last_name": "LastName19",
+    "email": "user19@example.com",
+    "registration_date": "2024-11-21T15:24:26.810279",
+    "country": "USA"
+  },
+  {
+    "customer_id": "aa622fbb-0ea8-48d5-b792-0d449701d809",
+    "first_name": "User20",
+    "last_name": "LastName20",
+    "email": "user20@example.com",
+    "registration_date": "2024-11-24T15:24:26.810294",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "b765c8ae-3d82-416f-907f-aa96af0e25d6",
+    "first_name": "User21",
+    "last_name": "LastName21",
+    "email": "user21@example.com",
+    "registration_date": "2025-06-20T15:24:26.810314",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "9f5ea93b-5ec6-4a2c-b6ea-d70f3205cdb4",
+    "first_name": "User22",
+    "last_name": "LastName22",
+    "email": "user22@example.com",
+    "registration_date": "2025-05-28T15:24:26.810330",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "e5de4da2-ad79-4386-abd8-040238f112b2",
+    "first_name": "User23",
+    "last_name": "LastName23",
+    "email": "user23@example.com",
+    "registration_date": "2024-09-23T15:24:26.810345",
+    "country": "UK"
+  },
+  {
+    "customer_id": "fbc92d7a-cdd3-4122-b07c-406b85144ae6",
+    "first_name": "User24",
+    "last_name": "LastName24",
+    "email": "user24@example.com",
+    "registration_date": "2025-07-04T15:24:26.810360",
+    "country": "UK"
+  },
+  {
+    "customer_id": "b5b71c92-6387-4d2e-a5e0-60efb4789936",
+    "first_name": "User25",
+    "last_name": "LastName25",
+    "email": "user25@example.com",
+    "registration_date": "2024-09-09T15:24:26.810381",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "1efc472f-6f36-44cb-977e-b18a613ec4f5",
+    "first_name": "User26",
+    "last_name": "LastName26",
+    "email": "user26@example.com",
+    "registration_date": "2024-12-27T15:24:26.810400",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "2994faeb-cb92-441a-81d1-8648967b7f27",
+    "first_name": "User27",
+    "last_name": "LastName27",
+    "email": "user27@example.com",
+    "registration_date": "2025-07-05T15:24:26.810431",
+    "country": "UK"
+  },
+  {
+    "customer_id": "1a22485c-7ef0-4eab-affb-b984611ea7d8",
+    "first_name": "User28",
+    "last_name": "LastName28",
+    "email": "user28@example.com",
+    "registration_date": "2025-06-20T15:24:26.810448",
+    "country": "USA"
+  },
+  {
+    "customer_id": "2992b81d-5b43-4c86-80c8-e67bf8204f86",
+    "first_name": "User29",
+    "last_name": "LastName29",
+    "email": "user29@example.com",
+    "registration_date": "2025-07-09T15:24:26.810464",
+    "country": "UK"
+  },
+  {
+    "customer_id": "eea43048-4b4b-414e-bc77-a2f98056fdf9",
+    "first_name": "User30",
+    "last_name": "LastName30",
+    "email": "user30@example.com",
+    "registration_date": "2025-04-28T15:24:26.810478",
+    "country": "USA"
+  },
+  {
+    "customer_id": "d6ea3d2b-c7e4-4923-bc7d-334b4a0fd342",
+    "first_name": "User31",
+    "last_name": "LastName31",
+    "email": "user31@example.com",
+    "registration_date": "2025-03-24T15:24:26.810493",
+    "country": "USA"
+  },
+  {
+    "customer_id": "aa5ee587-7a95-43e9-a951-83d1a9416539",
+    "first_name": "User32",
+    "last_name": "LastName32",
+    "email": "user32@example.com",
+    "registration_date": "2025-01-14T15:24:26.810513",
+    "country": "USA"
+  },
+  {
+    "customer_id": "09e22951-0073-45f3-9ee2-fac9b991ab47",
+    "first_name": "User33",
+    "last_name": "LastName33",
+    "email": "user33@example.com",
+    "registration_date": "2024-11-06T15:24:26.810529",
+    "country": "USA"
+  },
+  {
+    "customer_id": "070031c0-661f-438a-b96a-01e3ae946f9e",
+    "first_name": "User34",
+    "last_name": "LastName34",
+    "email": "user34@example.com",
+    "registration_date": "2025-01-02T15:24:26.810544",
+    "country": "UK"
+  },
+  {
+    "customer_id": "9eb6a396-5ab6-460a-9983-5cd0e0a04195",
+    "first_name": "User35",
+    "last_name": "LastName35",
+    "email": "user35@example.com",
+    "registration_date": "2025-02-17T15:24:26.810559",
+    "country": "USA"
+  },
+  {
+    "customer_id": "95503fdb-e52b-47e9-a3bc-a95634975a10",
+    "first_name": "User36",
+    "last_name": "LastName36",
+    "email": "user36@example.com",
+    "registration_date": "2025-01-19T15:24:26.810573",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "cd8dd83d-e157-45ef-973b-c44d44a1b584",
+    "first_name": "User37",
+    "last_name": "LastName37",
+    "email": "user37@example.com",
+    "registration_date": "2025-06-20T15:24:26.810588",
+    "country": "UK"
+  },
+  {
+    "customer_id": "4db2e6be-8540-402c-8479-75a315abcca3",
+    "first_name": "User38",
+    "last_name": "LastName38",
+    "email": "user38@example.com",
+    "registration_date": "2025-05-18T15:24:26.810602",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "662f2c92-deb0-4a27-ae08-5284e7e28c00",
+    "first_name": "User39",
+    "last_name": "LastName39",
+    "email": "user39@example.com",
+    "registration_date": "2024-10-23T15:24:26.810616",
+    "country": "USA"
+  },
+  {
+    "customer_id": "d5e1bd11-114a-4992-9d44-527b6b30f7d1",
+    "first_name": "User40",
+    "last_name": "LastName40",
+    "email": "user40@example.com",
+    "registration_date": "2025-03-08T15:24:26.810636",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "8b7557f6-a1d0-4fce-9170-4ad6d174f159",
+    "first_name": "User41",
+    "last_name": "LastName41",
+    "email": "user41@example.com",
+    "registration_date": "2025-03-11T15:24:26.810652",
+    "country": "USA"
+  },
+  {
+    "customer_id": "a2b160ab-121a-40d7-b1a6-93c277844baa",
+    "first_name": "User42",
+    "last_name": "LastName42",
+    "email": "user42@example.com",
+    "registration_date": "2024-11-20T15:24:26.810666",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "062c8107-229a-40c4-bcc1-d60e09e6d8f9",
+    "first_name": "User43",
+    "last_name": "LastName43",
+    "email": "user43@example.com",
+    "registration_date": "2025-04-11T15:24:26.810681",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "9c0eac00-1366-4c70-94af-d12b1d132009",
+    "first_name": "User44",
+    "last_name": "LastName44",
+    "email": "user44@example.com",
+    "registration_date": "2025-05-06T15:24:26.810699",
+    "country": "UK"
+  },
+  {
+    "customer_id": "4c44f248-227d-4db1-8b26-6499a59c7f21",
+    "first_name": "User45",
+    "last_name": "LastName45",
+    "email": "user45@example.com",
+    "registration_date": "2024-09-19T15:24:26.810714",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "b6f76c40-c4aa-4178-bcb8-1194d4ddee5d",
+    "first_name": "User46",
+    "last_name": "LastName46",
+    "email": "user46@example.com",
+    "registration_date": "2025-03-30T15:24:26.810729",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "7505df78-8f59-44c0-962a-66a0bef141e6",
+    "first_name": "User47",
+    "last_name": "LastName47",
+    "email": "user47@example.com",
+    "registration_date": "2024-10-12T15:24:26.810743",
+    "country": "USA"
+  },
+  {
+    "customer_id": "6e94d330-8363-4f9d-9f68-08d765e5f605",
+    "first_name": "User48",
+    "last_name": "LastName48",
+    "email": "user48@example.com",
+    "registration_date": "2024-12-03T15:24:26.810758",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "c7bb26b1-da0c-4b67-99f6-8183f6f90a28",
+    "first_name": "User49",
+    "last_name": "LastName49",
+    "email": "user49@example.com",
+    "registration_date": "2025-06-18T15:24:26.810773",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "4417a537-4dac-4cd2-877e-c781aa8b2fa2",
+    "first_name": "User50",
+    "last_name": "LastName50",
+    "email": "user50@example.com",
+    "registration_date": "2025-03-31T15:24:26.810788",
+    "country": "UK"
+  },
+  {
+    "customer_id": "510381d8-2ffc-4d32-9921-8daaa37aaf7d",
+    "first_name": "User51",
+    "last_name": "LastName51",
+    "email": "user51@example.com",
+    "registration_date": "2024-09-12T15:24:26.810802",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "e4385914-a6e8-4261-9841-125e923dbce7",
+    "first_name": "User52",
+    "last_name": "LastName52",
+    "email": "user52@example.com",
+    "registration_date": "2025-03-04T15:24:26.810817",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "db6a3df0-6efc-47b6-8b0d-0331fccf98e3",
+    "first_name": "User53",
+    "last_name": "LastName53",
+    "email": "user53@example.com",
+    "registration_date": "2025-04-10T15:24:26.810836",
+    "country": "USA"
+  },
+  {
+    "customer_id": "1e7b0890-355b-458a-9a66-fb17cc8ddb56",
+    "first_name": "User54",
+    "last_name": "LastName54",
+    "email": "user54@example.com",
+    "registration_date": "2025-06-08T15:24:26.810852",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "4ebb4da1-2549-4a56-a00a-06bbe488cdab",
+    "first_name": "User55",
+    "last_name": "LastName55",
+    "email": "user55@example.com",
+    "registration_date": "2024-08-30T15:24:26.810866",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "b9b2a7f3-f779-4c59-be56-72d891b62f98",
+    "first_name": "User56",
+    "last_name": "LastName56",
+    "email": "user56@example.com",
+    "registration_date": "2024-12-14T15:24:26.810880",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "f3024da2-ede3-4b00-a8ba-d656ff215d58",
+    "first_name": "User57",
+    "last_name": "LastName57",
+    "email": "user57@example.com",
+    "registration_date": "2024-09-27T15:24:26.810896",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "7891d402-ed3b-40ee-b223-7f49c30b9ba4",
+    "first_name": "User58",
+    "last_name": "LastName58",
+    "email": "user58@example.com",
+    "registration_date": "2025-06-07T15:24:26.810912",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "97bea711-86f3-453d-8214-ba69137c9f55",
+    "first_name": "User59",
+    "last_name": "LastName59",
+    "email": "user59@example.com",
+    "registration_date": "2025-05-15T15:24:26.810933",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "15eaf6ff-e8e5-4c07-9396-6f42dc27c4f0",
+    "first_name": "User60",
+    "last_name": "LastName60",
+    "email": "user60@example.com",
+    "registration_date": "2025-07-13T15:24:26.810952",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "0c242e13-2575-424b-99c1-34ac0d821a7f",
+    "first_name": "User61",
+    "last_name": "LastName61",
+    "email": "user61@example.com",
+    "registration_date": "2025-04-30T15:24:26.810968",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "1c440a79-b9ab-46a1-9441-eff5f20cdd08",
+    "first_name": "User62",
+    "last_name": "LastName62",
+    "email": "user62@example.com",
+    "registration_date": "2025-06-23T15:24:26.810982",
+    "country": "UK"
+  },
+  {
+    "customer_id": "87f55fdd-36ee-4fbd-9438-5df3e28c1455",
+    "first_name": "User63",
+    "last_name": "LastName63",
+    "email": "user63@example.com",
+    "registration_date": "2025-05-05T15:24:26.810996",
+    "country": "UK"
+  },
+  {
+    "customer_id": "764ecb5a-ae31-4709-9584-725bb9ead63b",
+    "first_name": "User64",
+    "last_name": "LastName64",
+    "email": "user64@example.com",
+    "registration_date": "2025-06-25T15:24:26.811011",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "23a268aa-513a-442d-9427-79e26d6cb88f",
+    "first_name": "User65",
+    "last_name": "LastName65",
+    "email": "user65@example.com",
+    "registration_date": "2025-03-01T15:24:26.811028",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "b8181676-8830-4f40-8905-c395e9caecff",
+    "first_name": "User66",
+    "last_name": "LastName66",
+    "email": "user66@example.com",
+    "registration_date": "2025-01-10T15:24:26.811042",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "c47eb189-c9ab-47b9-bc4a-b4d42c135c7c",
+    "first_name": "User67",
+    "last_name": "LastName67",
+    "email": "user67@example.com",
+    "registration_date": "2025-06-23T15:24:26.811056",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "d698bc98-ff9e-4c34-aa70-484ef1a96e67",
+    "first_name": "User68",
+    "last_name": "LastName68",
+    "email": "user68@example.com",
+    "registration_date": "2025-02-02T15:24:26.811070",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "b38d16f0-edf5-4da6-81e3-21910e410d9a",
+    "first_name": "User69",
+    "last_name": "LastName69",
+    "email": "user69@example.com",
+    "registration_date": "2025-04-16T15:24:26.811088",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "5316acb9-6a77-4c1f-b86a-914cbc97ac76",
+    "first_name": "User70",
+    "last_name": "LastName70",
+    "email": "user70@example.com",
+    "registration_date": "2024-12-24T15:24:26.811103",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "0346dc56-38b8-4e4f-95e5-03aa4ae0a7b9",
+    "first_name": "User71",
+    "last_name": "LastName71",
+    "email": "user71@example.com",
+    "registration_date": "2025-01-16T15:24:26.811118",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "9938b58e-5d2f-4c1b-9033-93ab77c3be07",
+    "first_name": "User72",
+    "last_name": "LastName72",
+    "email": "user72@example.com",
+    "registration_date": "2024-11-09T15:24:26.811132",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "6e7209f1-4563-41d7-8e85-f8bbe851d4a5",
+    "first_name": "User73",
+    "last_name": "LastName73",
+    "email": "user73@example.com",
+    "registration_date": "2025-06-20T15:24:26.811147",
+    "country": "UK"
+  },
+  {
+    "customer_id": "6f7a9c9d-580f-481a-bfae-d564c78c240b",
+    "first_name": "User74",
+    "last_name": "LastName74",
+    "email": "user74@example.com",
+    "registration_date": "2025-07-31T15:24:26.811161",
+    "country": "USA"
+  },
+  {
+    "customer_id": "561c463c-c640-43fc-ad11-1acb4d0daf3d",
+    "first_name": "User75",
+    "last_name": "LastName75",
+    "email": "user75@example.com",
+    "registration_date": "2025-01-12T15:24:26.811179",
+    "country": "UK"
+  },
+  {
+    "customer_id": "dddfb698-1dcc-44fc-8670-92e29179161c",
+    "first_name": "User76",
+    "last_name": "LastName76",
+    "email": "user76@example.com",
+    "registration_date": "2025-01-04T15:24:26.811193",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "52902af2-c100-49b7-99b9-b1f136c2e7ed",
+    "first_name": "User77",
+    "last_name": "LastName77",
+    "email": "user77@example.com",
+    "registration_date": "2025-01-01T15:24:26.811220",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "8eeb8a87-d007-486e-9ced-5e6b2f722f6f",
+    "first_name": "User78",
+    "last_name": "LastName78",
+    "email": "user78@example.com",
+    "registration_date": "2025-03-18T15:24:26.811235",
+    "country": "UK"
+  },
+  {
+    "customer_id": "eeca565b-6e46-41d1-947b-095435920347",
+    "first_name": "User79",
+    "last_name": "LastName79",
+    "email": "user79@example.com",
+    "registration_date": "2025-07-20T15:24:26.811253",
+    "country": "USA"
+  },
+  {
+    "customer_id": "35ab8f10-10b5-42fe-8d4a-a21f47b89ec8",
+    "first_name": "User80",
+    "last_name": "LastName80",
+    "email": "user80@example.com",
+    "registration_date": "2025-08-14T15:24:26.811269",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "c8921b4d-e740-4761-9937-b322c1727ff6",
+    "first_name": "User81",
+    "last_name": "LastName81",
+    "email": "user81@example.com",
+    "registration_date": "2025-05-30T15:24:26.811283",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "f5895557-6cfb-414f-b823-9809250f67a9",
+    "first_name": "User82",
+    "last_name": "LastName82",
+    "email": "user82@example.com",
+    "registration_date": "2025-02-12T15:24:26.811297",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "5817eb07-90bf-4049-9e7f-0af9e2c3b79e",
+    "first_name": "User83",
+    "last_name": "LastName83",
+    "email": "user83@example.com",
+    "registration_date": "2025-05-21T15:24:26.811311",
+    "country": "USA"
+  },
+  {
+    "customer_id": "c4282752-a50d-4f51-8363-ef9e3c60ba00",
+    "first_name": "User84",
+    "last_name": "LastName84",
+    "email": "user84@example.com",
+    "registration_date": "2025-06-06T15:24:26.811325",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "5a3ca24a-7588-4697-bb72-aa562579b8d2",
+    "first_name": "User85",
+    "last_name": "LastName85",
+    "email": "user85@example.com",
+    "registration_date": "2025-03-29T15:24:26.811339",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "3b251d65-52f2-4640-aabe-69bdd78b5444",
+    "first_name": "User86",
+    "last_name": "LastName86",
+    "email": "user86@example.com",
+    "registration_date": "2025-03-09T15:24:26.811352",
+    "country": "Australia"
+  },
+  {
+    "customer_id": "b9202903-eab6-4f3f-b2ed-91f8093dc7fe",
+    "first_name": "User87",
+    "last_name": "LastName87",
+    "email": "user87@example.com",
+    "registration_date": "2024-09-23T15:24:26.811365",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "90fc6dbd-1808-42af-aae4-93a1ad32c53b",
+    "first_name": "User88",
+    "last_name": "LastName88",
+    "email": "user88@example.com",
+    "registration_date": "2024-11-26T15:24:26.811380",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "ed44079e-067e-4d41-8c43-bb81a4668d6c",
+    "first_name": "User89",
+    "last_name": "LastName89",
+    "email": "user89@example.com",
+    "registration_date": "2025-01-29T15:24:26.811394",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "9782439b-5fc7-439c-86ce-7aded7e69798",
+    "first_name": "User90",
+    "last_name": "LastName90",
+    "email": "user90@example.com",
+    "registration_date": "2025-04-03T15:24:26.811408",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "e743cbbe-c817-41fb-93da-0e592dcb655a",
+    "first_name": "User91",
+    "last_name": "LastName91",
+    "email": "user91@example.com",
+    "registration_date": "2025-01-07T15:24:26.811422",
+    "country": "USA"
+  },
+  {
+    "customer_id": "661e8024-1100-4c49-a346-008618254199",
+    "first_name": "User92",
+    "last_name": "LastName92",
+    "email": "user92@example.com",
+    "registration_date": "2025-01-14T15:24:26.811435",
+    "country": "UK"
+  },
+  {
+    "customer_id": "2980dcd0-73e2-4c7d-9367-a0f0c8fe85b2",
+    "first_name": "User93",
+    "last_name": "LastName93",
+    "email": "user93@example.com",
+    "registration_date": "2025-07-15T15:24:26.811451",
+    "country": "USA"
+  },
+  {
+    "customer_id": "1fca9d8c-6e21-4fde-aed2-9aae5d2a3ab3",
+    "first_name": "User94",
+    "last_name": "LastName94",
+    "email": "user94@example.com",
+    "registration_date": "2025-08-18T15:24:26.811465",
+    "country": "UK"
+  },
+  {
+    "customer_id": "06621ec5-86b1-457e-998c-837a771cce61",
+    "first_name": "User95",
+    "last_name": "LastName95",
+    "email": "user95@example.com",
+    "registration_date": "2025-03-18T15:24:26.811484",
+    "country": "UK"
+  },
+  {
+    "customer_id": "9b8ca895-0335-4b6a-b7c9-01addbdd9bb2",
+    "first_name": "User96",
+    "last_name": "LastName96",
+    "email": "user96@example.com",
+    "registration_date": "2024-11-02T15:24:26.811505",
+    "country": "Germany"
+  },
+  {
+    "customer_id": "b9440421-f57e-4c5d-ab26-cc0c1dd930be",
+    "first_name": "User97",
+    "last_name": "LastName97",
+    "email": "user97@example.com",
+    "registration_date": "2024-10-24T15:24:26.811520",
+    "country": "Canada"
+  },
+  {
+    "customer_id": "9b64ae08-cd7d-4ddc-a7c0-386de8d4a3d7",
+    "first_name": "User98",
+    "last_name": "LastName98",
+    "email": "user98@example.com",
+    "registration_date": "2025-07-28T15:24:26.811534",
+    "country": "USA"
+  },
+  {
+    "customer_id": "c8a92eb6-b588-4d7e-86c4-cd669718de1d",
+    "first_name": "User99",
+    "last_name": "LastName99",
+    "email": "user99@example.com",
+    "registration_date": "2025-01-25T15:24:26.811552",
+    "country": "USA"
+  }
+]
