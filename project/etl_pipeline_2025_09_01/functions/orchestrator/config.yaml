@@ -1,0 +1,37 @@
+# Pipeline Configuration
+
+project:
+  id: static-bond-469907-a0
+  region: us-central1
+
+functions:
+  validation_url: "https://us-central1-static-bond-469907-a0.cloudfunctions.net/validate-data"
+  dataproc_url: "https://us-central1-static-bond-469907-a0.cloudfunctions.net/manage-dataproc"
+  spark_job_url: "https://us-central1-static-bond-469907-a0.cloudfunctions.net/submit-spark-job"
+  bigquery_url: "https://us-central1-static-bond-469907-a0.cloudfunctions.net/load-bigquery"
+
+storage:
+  raw_bucket: raw-data-bucket-2025
+  processed_bucket: processed-data-bucket-2025
+  archive_bucket: archive-data-bucket-2025
+  state_folder: pipeline_state
+
+dataproc:
+  cluster_name: etl-cluster-temp
+  region: us-central1
+  zone: us-central1-a
+  master_machine_type: n1-standard-2
+  worker_machine_type: n1-standard-2
+  num_workers: 2
+  max_workers: 2
+
+bigquery:
+  dataset_id: etl_pipeline_data
+  tables:
+    customers: customers_table
+    orders: orders_table
+    products: products_table
+
+monitoring:
+  log_level: INFO
+  enable_alerts: true

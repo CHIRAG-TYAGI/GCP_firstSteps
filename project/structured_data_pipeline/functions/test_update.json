@@ -1,0 +1,10 @@
+[
+  {
+    "customer_id": "test123",
+    "first_name": "Test",
+    "last_name": "UserFinal",
+    "email": "test.final@example.com",
+    "registration_date": "2024-01-01T00:00:00",
+    "country": "FR"
+  }
+]

@@ -1,0 +1,35 @@
+# Pipeline Configuration
+
+project:
+  id: static-bond-469907-a0
+  region: us-central1
+  zone: us-central1-a
+
+storage:
+  raw_bucket: raw-data-bucket-2025
+  processed_bucket: processed-data-bucket-2025
+  archive_bucket: archive-data-bucket-2025
+
+bigquery:
+  raw_dataset: raw_data
+  processed_dataset: processed_data
+  reporting_dataset: reporting_data
+
+dataproc:
+  cluster_name: etl-cluster
+  master_machine_type: n1-standard-4
+  worker_machine_type: n1-standard-4
+  num_workers: 2
+  max_workers: 6
+
+processing:
+  batch_size: 100000
+  parallel_jobs: 4
+  timeout_seconds: 3600
+  retries: 3
+
+monitoring:
+  enable_alerts: true
+  alert_email: your.email@domain.com
+  metrics_namespace: custom.googleapis.com/etl
+  log_level: INFO

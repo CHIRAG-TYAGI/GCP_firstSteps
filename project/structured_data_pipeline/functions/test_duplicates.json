@@ -1,0 +1,26 @@
+[
+  {
+    "customer_id": "test123",
+    "first_name": "Test",
+    "last_name": "User",
+    "email": "test@example.com",
+    "registration_date": "2024-01-01T00:00:00",
+    "country": "US"
+  },
+  {
+    "customer_id": "test123",
+    "first_name": "Test",
+    "last_name": "UserUpdated",
+    "email": "test.updated@example.com",
+    "registration_date": "2024-01-01T00:00:00",
+    "country": "UK"
+  },
+  {
+    "customer_id": "test456",
+    "first_name": "Another",
+    "last_name": "User",
+    "email": "another@example.com",
+    "registration_date": "2024-01-02T00:00:00",
+    "country": "CA"
+  }
+]

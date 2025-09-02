@@ -1,0 +1,49 @@
+# Data Quality Rules
+
+tables:
+  customers:
+    rules:
+      - column: customer_id
+        rule: not_null
+        severity: error
+      - column: email
+        rule: email_format
+        severity: error
+      - column: created_date
+        rule: date_format
+        severity: warning
+      
+  orders:
+    rules:
+      - column: order_id
+        rule: not_null
+        severity: error
+      - column: customer_id
+        rule: foreign_key
+        reference: customers.customer_id
+        severity: error
+      - column: total_amount
+        rule: positive_number
+        severity: error
+
+  products:
+    rules:
+      - column: product_id
+        rule: not_null
+        severity: error
+      - column: price
+        rule: positive_number
+        severity: error
+      - column: stock_quantity
+        rule: non_negative_number
+        severity: warning
+
+validation:
+  fail_on_error: true
+  warn_on_warning: true
+  log_all_checks: true
+  
+thresholds:
+  max_null_percentage: 5
+  max_duplicate_percentage: 1
+  min_records_per_batch: 100
