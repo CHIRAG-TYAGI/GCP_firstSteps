@@ -1,6 +1,24 @@
-# GCP Data Engineering Learning Project
+# GCP E-Commerce Data Engineering Pipeline
 
-This repository contains resources and code for learning Google Cloud Platform (GCP) Data Engineering services. The project includes a sample e-commerce data pipeline that demonstrates various GCP services and best practices.
+An end-to-end Google Cloud Platform data engineering pipeline processing synthetic e-commerce customer, product, and order streams from raw object storage into analytical BigQuery warehouse schemas.
+
+## Architecture Flow
+```text
+Synthetic E-Commerce Generator (JSON / CSV)
+        |
+        v
+Google Cloud Storage (Raw Landing Zone)
+   |-- customers.json
+   |-- products.csv
+   |-- orders.csv
+   |-- order_items.csv
+        |
+        v  (Cloud Functions / Dataflow ETL)
+BigQuery Data Warehouse (`ecommerce_data.*`)
+        |
+        v
+BI & Analytical Reporting
+```
 
 ## Project Structure
 
