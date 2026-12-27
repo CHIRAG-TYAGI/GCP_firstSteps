@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & GCP Credentials
+.env
+.env.*
+*.key
+*.pem
+*service-account*.json
+*credentials*.json
+
+# Personal & Scratch
+.agents/
+personal/
+private/
+scratch/
+*.personal.md
+*.local.*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

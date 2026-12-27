@@ -1,97 +1,43 @@
 # GCP E-Commerce Data Engineering Pipeline
 
-An end-to-end Google Cloud Platform data engineering pipeline processing synthetic e-commerce customer, product, and order streams from raw object storage into analytical BigQuery warehouse schemas.
+[![CI](https://github.com/CHIRAG-TYAGI/GCP_firstSteps/actions/workflows/ci.yml/badge.svg)](https://github.com/CHIRAG-TYAGI/GCP_firstSteps/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+Enterprise-grade **Google Cloud Platform (GCS → Cloud Functions → BigQuery)** data engineering pipeline with declarative schema & data-quality gates, identifier injection guards, SHA-256 batch reconciliation, idempotent BigQuery `MERGE` deduplication, dead-letter queue (`error/` + `error_logs/`) archival, and automated CI tests.
+
+---
 
 ## Architecture Flow
-```text
-Synthetic E-Commerce Generator (JSON / CSV)
-        |
-        v
-Google Cloud Storage (Raw Landing Zone)
-   |-- customers.json
-   |-- products.csv
-   |-- orders.csv
-   |-- order_items.csv
-        |
-        v  (Cloud Functions / Dataflow ETL)
-BigQuery Data Warehouse (`ecommerce_data.*`)
-        |
-        v
-BI & Analytical Reporting
+
+```mermaid
+flowchart LR
+    GEN["generate_sample_data.py<br/>(NDJSON / CSV)"] --> GCS["GCS Landing Zone<br/>input/*.csv, *.json"]
+    GCS --> VAL["DataValidator & Path Guard<br/>(Strict Schema, Email/Numeric Rules)"]
+    VAL -->|"Fail / Strict Mode"| DLQ["DLQ Archival<br/>error/ + error_logs/*.error.json"]
+    VAL -->|"Pass"| REC["SHA-256 Reconciliation & Transform<br/>(Row Count, Numeric Sums, Checksum)"]
+    REC --> STG["BigQuery Staging Load<br/>(Validated Identifiers + Temp CSV Fallback)"]
+    STG --> MRG["Idempotent BigQuery MERGE<br/>(ROW_NUMBER Dedup + TRUNCATE Staging)"]
+    MRG --> DONE["Move GCS Object -> processed/"]
 ```
 
-## Project Structure
+---
 
+## Enterprise Capabilities Implemented
+
+1. **Lazy Cloud Client Initialization & Injection:** `get_storage_client()` and `get_bigquery_client()` avoid import-time ADC failures and enable deterministic offline unit/integration testing via dependency injection.
+2. **Input Path & Identifier Hardening:** Rejects path traversal (`..`), invalid GCS prefixes, and non-alphanumeric BigQuery project/dataset/table identifiers before dynamic DDL/`MERGE` execution.
+3. **Declarative Quality & Reconciliation Engine:** Enforces strict email regex, positive numeric constraints, non-mutating DataFrame cleaning, and deterministic SHA-256 checksum + row/amount reconciliation reports (`compute_reconciliation_report`).
+4. **Dead-Letter Queue (DLQ) & Error Telemetry:** Failed files automatically move to `error/` alongside structured JSON failure diagnostics in `error_logs/`.
+5. **Valid BigQuery DDL (`project/schemas.sql`):** Partitioned (`DATE(order_date)`) and clustered production schemas for `customers`, `products`, `orders`, and `order_items`.
+
+---
+
+## Quick Start & Offline Tests
+
+```powershell
+python -m pip install -r project/structured_data_pipeline/functions/requirements.txt pytest
+python -m pytest project/structured_data_pipeline/tests -v
+
+# Generate synthetic referential dataset locally
+python project/generate_sample_data.py
 ```
-├── docs/
-│   ├── learning_plan.md           # 7-day learning plan
-│   ├── daily_activities/         
-│   │   └── day1_guide.md         # Detailed Day 1 activities
-│   └── setup_guides/
-│       └── setting_up_gcloud_in_vscode.md  # GCP SDK setup guide
-│
-├── project/
-│   ├── architecture.md           # Project architecture documentation
-│   ├── generate_sample_data.py  # Sample data generation script
-│   ├── schemas.sql             # Database schemas
-│   └── sample_data/           # Generated sample data
-│       ├── customers.json
-│       ├── products.csv
-│       ├── orders.csv
-│       └── order_items.csv
-```
-
-## Getting Started
-
-1. Follow the setup guide in `docs/setup_guides/setting_up_gcloud_in_vscode.md`
-2. Review the learning plan in `docs/learning_plan.md`
-3. Start with Day 1 activities in `docs/daily_activities/day1_guide.md`
-
-## Project Components
-
-### 1. Sample Data Generator
-- Generates realistic e-commerce data
-- Creates customers, products, orders, and order items
-- Outputs both JSON and CSV formats
-
-### 2. GCP Services Used
-- Cloud Storage (data lake)
-- BigQuery (data warehouse)
-- Cloud Functions (serverless compute)
-- Dataflow (data processing)
-- Data Studio (visualization)
-
-### 3. Data Pipeline
-```
-Raw Data (Cloud Storage)
-    ├── customers.json
-    ├── products.csv
-    ├── orders.csv
-    └── order_items.csv
-    
-BigQuery Tables
-    ├── ecommerce_data.customers
-    ├── ecommerce_data.products
-    ├── ecommerce_data.orders
-    └── ecommerce_data.order_items
-```
-
-## Learning Path
-
-1. **Day 1**: Foundation & Storage
-   - GCP Environment Setup
-   - Cloud Storage Basics
-   - BigQuery Fundamentals
-
-2. **Days 2-7**: Advanced Topics
-   - Data Processing with Dataflow
-   - Apache Beam Programming
-   - Data Warehouse Design
-   - Pipeline Orchestration
-   - Analytics and ML
-
-## Prerequisites
-- Python 3.x
-- Google Cloud SDK
-- VS Code
-- GCP Account (Free Tier)
